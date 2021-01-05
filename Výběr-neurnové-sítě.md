@@ -1,1 +1,7 @@
-TODO:
+# Výběr předtrénované neuronové sítě
+
+odkaz: [vyber predtrenovane neurnove site + navod](https://towardsdatascience.com/how-to-choose-the-best-keras-pre-trained-model-for-image-classification-b850ca4428d4)
+
+Použití předtrénované neuronové sítě na svůj dataset ==> TRANSFER LEARNING
+
+text o tranferlearningu: [popis transfer learning ](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
