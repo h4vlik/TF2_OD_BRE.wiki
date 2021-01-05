@@ -5,3 +5,5 @@ odkaz: [vyber predtrenovane neurnove site + navod](https://towardsdatascience.co
 Použití předtrénované neuronové sítě na svůj dataset ==> TRANSFER LEARNING
 
 text o tranferlearningu: [popis transfer learning ](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
+
+příklad transferlearningu: [tf transfer learning](https://www.tensorflow.org/tutorials/images/transfer_learning)
