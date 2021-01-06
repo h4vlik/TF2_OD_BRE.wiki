@@ -7,3 +7,5 @@ Použití předtrénované neuronové sítě na svůj dataset ==> TRANSFER LEARN
 text o tranferlearningu: [popis transfer learning ](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
 
 příklad transferlearningu: [tf transfer learning](https://www.tensorflow.org/tutorials/images/transfer_learning)
+
+soubor předtrénovaných neuronových sítí: [github neuronky zoo](https://github.com/onnx/models)
