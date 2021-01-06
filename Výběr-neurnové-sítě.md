@@ -11,3 +11,5 @@ příklad transferlearningu: [tf transfer learning](https://www.tensorflow.org/t
 soubor předtrénovaných neuronových sítí: [github neuronky zoo](https://github.com/onnx/models)
 
 soubor předtrénovaných neuronových sítí: [TF-slim image classification models](https://github.com/tensorflow/models/tree/master/research/slim)
+
+DULEZITE - transfer training EfficientNet: [postup pro trenink efficitentNet](https://keras.io/examples/vision/image_classification_efficientnet_fine_tuning/)
