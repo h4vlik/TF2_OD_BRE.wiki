@@ -12,4 +12,11 @@ soubor předtrénovaných neuronových sítí: [github neuronky zoo](https://git
 
 soubor předtrénovaných neuronových sítí: [TF-slim image classification models](https://github.com/tensorflow/models/tree/master/research/slim)
 
+# Kudy dal
+- idealni pouzit neuronku natrenovanou na [SVHN dataset]: (http://ufldl.stanford.edu/housenumbers/) - konkretne format 2
+- ulozeny model predtrenovane site + cely kod [tady]: (https://www.kaggle.com/dimitriosroussis/svhn-classification-with-cnn-keras-96-acc?select=extra_32x32.mat)
+
+# dalsi ceste
+- pouzit sit efficientNet - problem v tom, ze je to trenovano na velky dataset a asi to nebude fungovat uplne dobre.
+
 DULEZITE - transfer training EfficientNet: [postup pro trenink efficitentNet](https://keras.io/examples/vision/image_classification_efficientnet_fine_tuning/)
