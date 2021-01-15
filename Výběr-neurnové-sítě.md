@@ -8,7 +8,7 @@ text o tranferlearningu: [popis transfer learning ](https://towardsdatascience.c
 
 příklad transferlearningu: [tf transfer learning](https://www.tensorflow.org/tutorials/images/transfer_learning)
 
-soubor předtrénovaných neuronových sítí: [github neuronky zoo](https://github.com/onnx/models)
+soubor předtrénovaných neuronových sítí: [github neuronky zoo](https://github.com/onnx/models) nebo [model zoo web](https://modelzoo.co/)
 
 soubor předtrénovaných neuronových sítí: [TF-slim image classification models](https://github.com/tensorflow/models/tree/master/research/slim)
 
